@@ -1,0 +1,11 @@
+E:\FPTU\Semeter9\Send_Mail\Email_Kafka\Kafka_And_Email\Domain\bin\Debug\net8.0\Domain.deps.json
+E:\FPTU\Semeter9\Send_Mail\Email_Kafka\Kafka_And_Email\Domain\bin\Debug\net8.0\Domain.dll
+E:\FPTU\Semeter9\Send_Mail\Email_Kafka\Kafka_And_Email\Domain\bin\Debug\net8.0\Domain.pdb
+E:\FPTU\Semeter9\Send_Mail\Email_Kafka\Kafka_And_Email\Domain\obj\Debug\net8.0\Domain.GeneratedMSBuildEditorConfig.editorconfig
+E:\FPTU\Semeter9\Send_Mail\Email_Kafka\Kafka_And_Email\Domain\obj\Debug\net8.0\Domain.AssemblyInfoInputs.cache
+E:\FPTU\Semeter9\Send_Mail\Email_Kafka\Kafka_And_Email\Domain\obj\Debug\net8.0\Domain.AssemblyInfo.cs
+E:\FPTU\Semeter9\Send_Mail\Email_Kafka\Kafka_And_Email\Domain\obj\Debug\net8.0\Domain.csproj.CoreCompileInputs.cache
+E:\FPTU\Semeter9\Send_Mail\Email_Kafka\Kafka_And_Email\Domain\obj\Debug\net8.0\Domain.dll
+E:\FPTU\Semeter9\Send_Mail\Email_Kafka\Kafka_And_Email\Domain\obj\Debug\net8.0\refint\Domain.dll
+E:\FPTU\Semeter9\Send_Mail\Email_Kafka\Kafka_And_Email\Domain\obj\Debug\net8.0\Domain.pdb
+E:\FPTU\Semeter9\Send_Mail\Email_Kafka\Kafka_And_Email\Domain\obj\Debug\net8.0\ref\Domain.dll

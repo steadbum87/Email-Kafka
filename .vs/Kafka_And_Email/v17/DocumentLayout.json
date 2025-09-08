@@ -1,0 +1,356 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\FPTU\\Semeter9\\Send_Mail\\Email_Kafka\\Kafka_And_Email\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{37FC3208-8434-488E-90C3-06BBA76474AE}|Kafka_And_Email\\Kafka_And_Email.csproj|e:\\fptu\\semeter9\\send_mail\\email_kafka\\kafka_and_email\\kafka_and_email\\middlewares\\quartzextension.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{37FC3208-8434-488E-90C3-06BBA76474AE}|Kafka_And_Email\\Kafka_And_Email.csproj|solutionrelative:kafka_and_email\\middlewares\\quartzextension.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37FC3208-8434-488E-90C3-06BBA76474AE}|Kafka_And_Email\\Kafka_And_Email.csproj|e:\\fptu\\semeter9\\send_mail\\email_kafka\\kafka_and_email\\kafka_and_email\\controllers\\testmailcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{37FC3208-8434-488E-90C3-06BBA76474AE}|Kafka_And_Email\\Kafka_And_Email.csproj|solutionrelative:kafka_and_email\\controllers\\testmailcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37FC3208-8434-488E-90C3-06BBA76474AE}|Kafka_And_Email\\Kafka_And_Email.csproj|e:\\fptu\\semeter9\\send_mail\\email_kafka\\kafka_and_email\\kafka_and_email\\jobs\\kafkaconsumerjob.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{37FC3208-8434-488E-90C3-06BBA76474AE}|Kafka_And_Email\\Kafka_And_Email.csproj|solutionrelative:kafka_and_email\\jobs\\kafkaconsumerjob.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B2BE105-0930-4FA5-BC57-54956746281F}|Service\\Infrastructure.csproj|e:\\fptu\\semeter9\\send_mail\\email_kafka\\kafka_and_email\\service\\kafka\\kafkaconsumer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5B2BE105-0930-4FA5-BC57-54956746281F}|Service\\Infrastructure.csproj|solutionrelative:service\\kafka\\kafkaconsumer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4EA314FA-BAAA-4D67-8CFD-9D3EEC04E2B3}|Application\\Application.csproj|e:\\fptu\\semeter9\\send_mail\\email_kafka\\kafka_and_email\\application\\interface\\ikafkaconsumer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4EA314FA-BAAA-4D67-8CFD-9D3EEC04E2B3}|Application\\Application.csproj|solutionrelative:application\\interface\\ikafkaconsumer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37FC3208-8434-488E-90C3-06BBA76474AE}|Kafka_And_Email\\Kafka_And_Email.csproj|e:\\fptu\\semeter9\\send_mail\\email_kafka\\kafka_and_email\\kafka_and_email\\controllers\\testproducercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{37FC3208-8434-488E-90C3-06BBA76474AE}|Kafka_And_Email\\Kafka_And_Email.csproj|solutionrelative:kafka_and_email\\controllers\\testproducercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37FC3208-8434-488E-90C3-06BBA76474AE}|Kafka_And_Email\\Kafka_And_Email.csproj|e:\\fptu\\semeter9\\send_mail\\email_kafka\\kafka_and_email\\kafka_and_email\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{37FC3208-8434-488E-90C3-06BBA76474AE}|Kafka_And_Email\\Kafka_And_Email.csproj|solutionrelative:kafka_and_email\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B2BE105-0930-4FA5-BC57-54956746281F}|Service\\Infrastructure.csproj|e:\\fptu\\semeter9\\send_mail\\email_kafka\\kafka_and_email\\service\\kafka\\kafkaproducer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5B2BE105-0930-4FA5-BC57-54956746281F}|Service\\Infrastructure.csproj|solutionrelative:service\\kafka\\kafkaproducer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B2BE105-0930-4FA5-BC57-54956746281F}|Service\\Infrastructure.csproj|e:\\fptu\\semeter9\\send_mail\\email_kafka\\kafka_and_email\\service\\email\\emailbusiness.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5B2BE105-0930-4FA5-BC57-54956746281F}|Service\\Infrastructure.csproj|solutionrelative:service\\email\\emailbusiness.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4EA314FA-BAAA-4D67-8CFD-9D3EEC04E2B3}|Application\\Application.csproj|e:\\fptu\\semeter9\\send_mail\\email_kafka\\kafka_and_email\\application\\interface\\iemailbusiness.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4EA314FA-BAAA-4D67-8CFD-9D3EEC04E2B3}|Application\\Application.csproj|solutionrelative:application\\interface\\iemailbusiness.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37FC3208-8434-488E-90C3-06BBA76474AE}|Kafka_And_Email\\Kafka_And_Email.csproj|e:\\fptu\\semeter9\\send_mail\\email_kafka\\kafka_and_email\\kafka_and_email\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{37FC3208-8434-488E-90C3-06BBA76474AE}|Kafka_And_Email\\Kafka_And_Email.csproj|solutionrelative:kafka_and_email\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B2BE105-0930-4FA5-BC57-54956746281F}|Service\\Infrastructure.csproj|e:\\fptu\\semeter9\\send_mail\\email_kafka\\kafka_and_email\\service\\email\\smtpsettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5B2BE105-0930-4FA5-BC57-54956746281F}|Service\\Infrastructure.csproj|solutionrelative:service\\email\\smtpsettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B2BE105-0930-4FA5-BC57-54956746281F}|Service\\Infrastructure.csproj|e:\\fptu\\semeter9\\send_mail\\email_kafka\\kafka_and_email\\service\\kafka\\kafkasettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5B2BE105-0930-4FA5-BC57-54956746281F}|Service\\Infrastructure.csproj|solutionrelative:service\\kafka\\kafkasettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37FC3208-8434-488E-90C3-06BBA76474AE}|Kafka_And_Email\\Kafka_And_Email.csproj|e:\\fptu\\semeter9\\send_mail\\email_kafka\\kafka_and_email\\kafka_and_email\\kafka_and_email.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{37FC3208-8434-488E-90C3-06BBA76474AE}|Kafka_And_Email\\Kafka_And_Email.csproj|solutionrelative:kafka_and_email\\kafka_and_email.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4EA314FA-BAAA-4D67-8CFD-9D3EEC04E2B3}|Application\\Application.csproj|e:\\fptu\\semeter9\\send_mail\\email_kafka\\kafka_and_email\\application\\interface\\ikafkaproducer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4EA314FA-BAAA-4D67-8CFD-9D3EEC04E2B3}|Application\\Application.csproj|solutionrelative:application\\interface\\ikafkaproducer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37FC3208-8434-488E-90C3-06BBA76474AE}|Kafka_And_Email\\Kafka_And_Email.csproj|e:\\fptu\\semeter9\\send_mail\\email_kafka\\kafka_and_email\\kafka_and_email\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{37FC3208-8434-488E-90C3-06BBA76474AE}|Kafka_And_Email\\Kafka_And_Email.csproj|solutionrelative:kafka_and_email\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0FE74967-BDB2-45CD-B92E-F61896120999}|Domain\\Domain.csproj|e:\\fptu\\semeter9\\send_mail\\email_kafka\\kafka_and_email\\domain\\entity\\userlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0FE74967-BDB2-45CD-B92E-F61896120999}|Domain\\Domain.csproj|solutionrelative:domain\\entity\\userlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B2BE105-0930-4FA5-BC57-54956746281F}|Service\\Infrastructure.csproj|e:\\fptu\\semeter9\\send_mail\\email_kafka\\kafka_and_email\\service\\infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{5B2BE105-0930-4FA5-BC57-54956746281F}|Service\\Infrastructure.csproj|solutionrelative:service\\infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0FE74967-BDB2-45CD-B92E-F61896120999}|Domain\\Domain.csproj|e:\\fptu\\semeter9\\send_mail\\email_kafka\\kafka_and_email\\domain\\domain.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{0FE74967-BDB2-45CD-B92E-F61896120999}|Domain\\Domain.csproj|solutionrelative:domain\\domain.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 10,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:131:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:132:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:133:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "KafkaConsumerJob.cs",
+              "DocumentMoniker": "E:\\FPTU\\Semeter9\\Send_Mail\\Email_Kafka\\Kafka_And_Email\\Kafka_And_Email\\Jobs\\KafkaConsumerJob.cs",
+              "RelativeDocumentMoniker": "Kafka_And_Email\\Jobs\\KafkaConsumerJob.cs",
+              "ToolTip": "E:\\FPTU\\Semeter9\\Send_Mail\\Email_Kafka\\Kafka_And_Email\\Kafka_And_Email\\Jobs\\KafkaConsumerJob.cs",
+              "RelativeToolTip": "Kafka_And_Email\\Jobs\\KafkaConsumerJob.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABcAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-02T03:41:26.478Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "E:\\FPTU\\Semeter9\\Send_Mail\\Email_Kafka\\Kafka_And_Email\\Kafka_And_Email\\appsettings.json",
+              "RelativeDocumentMoniker": "Kafka_And_Email\\appsettings.json",
+              "ToolTip": "E:\\FPTU\\Semeter9\\Send_Mail\\Email_Kafka\\Kafka_And_Email\\Kafka_And_Email\\appsettings.json",
+              "RelativeToolTip": "Kafka_And_Email\\appsettings.json",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAuwBEAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-02T03:44:40.555Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "EmailBusiness.cs",
+              "DocumentMoniker": "E:\\FPTU\\Semeter9\\Send_Mail\\Email_Kafka\\Kafka_And_Email\\Service\\Email\\EmailBusiness.cs",
+              "RelativeDocumentMoniker": "Service\\Email\\EmailBusiness.cs",
+              "ToolTip": "E:\\FPTU\\Semeter9\\Send_Mail\\Email_Kafka\\Kafka_And_Email\\Service\\Email\\EmailBusiness.cs",
+              "RelativeToolTip": "Service\\Email\\EmailBusiness.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAgwCgAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-02T03:29:34.665Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "KafkaSettings.cs",
+              "DocumentMoniker": "E:\\FPTU\\Semeter9\\Send_Mail\\Email_Kafka\\Kafka_And_Email\\Service\\Kafka\\KafkaSettings.cs",
+              "RelativeDocumentMoniker": "Service\\Kafka\\KafkaSettings.cs",
+              "ToolTip": "E:\\FPTU\\Semeter9\\Send_Mail\\Email_Kafka\\Kafka_And_Email\\Service\\Kafka\\KafkaSettings.cs",
+              "RelativeToolTip": "Service\\Kafka\\KafkaSettings.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-05T11:08:30.819Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "QuartzExtension.cs",
+              "DocumentMoniker": "E:\\FPTU\\Semeter9\\Send_Mail\\Email_Kafka\\Kafka_And_Email\\Kafka_And_Email\\MiddleWares\\QuartzExtension.cs",
+              "RelativeDocumentMoniker": "Kafka_And_Email\\MiddleWares\\QuartzExtension.cs",
+              "ToolTip": "E:\\FPTU\\Semeter9\\Send_Mail\\Email_Kafka\\Kafka_And_Email\\Kafka_And_Email\\MiddleWares\\QuartzExtension.cs",
+              "RelativeToolTip": "Kafka_And_Email\\MiddleWares\\QuartzExtension.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-05T13:18:02.147Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "KafkaConsumer.cs",
+              "DocumentMoniker": "E:\\FPTU\\Semeter9\\Send_Mail\\Email_Kafka\\Kafka_And_Email\\Service\\Kafka\\KafkaConsumer.cs",
+              "RelativeDocumentMoniker": "Service\\Kafka\\KafkaConsumer.cs",
+              "ToolTip": "E:\\FPTU\\Semeter9\\Send_Mail\\Email_Kafka\\Kafka_And_Email\\Service\\Kafka\\KafkaConsumer.cs",
+              "RelativeToolTip": "Service\\Kafka\\KafkaConsumer.cs",
+              "ViewState": "AgIAAEQAAAAAAAAAAAAAwE8AAABVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-05T12:44:53.397Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "KafkaProducer.cs",
+              "DocumentMoniker": "E:\\FPTU\\Semeter9\\Send_Mail\\Email_Kafka\\Kafka_And_Email\\Service\\Kafka\\KafkaProducer.cs",
+              "RelativeDocumentMoniker": "Service\\Kafka\\KafkaProducer.cs",
+              "ToolTip": "E:\\FPTU\\Semeter9\\Send_Mail\\Email_Kafka\\Kafka_And_Email\\Service\\Kafka\\KafkaProducer.cs",
+              "RelativeToolTip": "Service\\Kafka\\KafkaProducer.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAcwAsAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-02T03:40:25.804Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "IKafkaConsumer.cs",
+              "DocumentMoniker": "E:\\FPTU\\Semeter9\\Send_Mail\\Email_Kafka\\Kafka_And_Email\\Application\\Interface\\IKafkaConsumer.cs",
+              "RelativeDocumentMoniker": "Application\\Interface\\IKafkaConsumer.cs",
+              "ToolTip": "E:\\FPTU\\Semeter9\\Send_Mail\\Email_Kafka\\Kafka_And_Email\\Application\\Interface\\IKafkaConsumer.cs",
+              "RelativeToolTip": "Application\\Interface\\IKafkaConsumer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-02T03:34:22.447Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "TestMailController.cs",
+              "DocumentMoniker": "E:\\FPTU\\Semeter9\\Send_Mail\\Email_Kafka\\Kafka_And_Email\\Kafka_And_Email\\Controllers\\TestMailController.cs",
+              "RelativeDocumentMoniker": "Kafka_And_Email\\Controllers\\TestMailController.cs",
+              "ToolTip": "E:\\FPTU\\Semeter9\\Send_Mail\\Email_Kafka\\Kafka_And_Email\\Kafka_And_Email\\Controllers\\TestMailController.cs",
+              "RelativeToolTip": "Kafka_And_Email\\Controllers\\TestMailController.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAB0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-02T03:59:20.116Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "TestProducerController.cs",
+              "DocumentMoniker": "E:\\FPTU\\Semeter9\\Send_Mail\\Email_Kafka\\Kafka_And_Email\\Kafka_And_Email\\Controllers\\TestProducerController.cs",
+              "RelativeDocumentMoniker": "Kafka_And_Email\\Controllers\\TestProducerController.cs",
+              "ToolTip": "E:\\FPTU\\Semeter9\\Send_Mail\\Email_Kafka\\Kafka_And_Email\\Kafka_And_Email\\Controllers\\TestProducerController.cs",
+              "RelativeToolTip": "Kafka_And_Email\\Controllers\\TestProducerController.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAowBUAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-02T03:42:43.891Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\FPTU\\Semeter9\\Send_Mail\\Email_Kafka\\Kafka_And_Email\\Kafka_And_Email\\Program.cs",
+              "RelativeDocumentMoniker": "Kafka_And_Email\\Program.cs",
+              "ToolTip": "E:\\FPTU\\Semeter9\\Send_Mail\\Email_Kafka\\Kafka_And_Email\\Kafka_And_Email\\Program.cs",
+              "RelativeToolTip": "Kafka_And_Email\\Program.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-02T03:03:38.079Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "SmtpSettings.cs",
+              "DocumentMoniker": "E:\\FPTU\\Semeter9\\Send_Mail\\Email_Kafka\\Kafka_And_Email\\Service\\Email\\SmtpSettings.cs",
+              "RelativeDocumentMoniker": "Service\\Email\\SmtpSettings.cs",
+              "ToolTip": "E:\\FPTU\\Semeter9\\Send_Mail\\Email_Kafka\\Kafka_And_Email\\Service\\Email\\SmtpSettings.cs",
+              "RelativeToolTip": "Service\\Email\\SmtpSettings.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAUwBAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-02T03:50:36.381Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "IEmailBusiness.cs",
+              "DocumentMoniker": "E:\\FPTU\\Semeter9\\Send_Mail\\Email_Kafka\\Kafka_And_Email\\Application\\Interface\\IEmailBusiness.cs",
+              "RelativeDocumentMoniker": "Application\\Interface\\IEmailBusiness.cs",
+              "ToolTip": "E:\\FPTU\\Semeter9\\Send_Mail\\Email_Kafka\\Kafka_And_Email\\Application\\Interface\\IEmailBusiness.cs",
+              "RelativeToolTip": "Application\\Interface\\IEmailBusiness.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAUwBIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-02T03:13:44.176Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Kafka_And_Email.csproj",
+              "DocumentMoniker": "E:\\FPTU\\Semeter9\\Send_Mail\\Email_Kafka\\Kafka_And_Email\\Kafka_And_Email\\Kafka_And_Email.csproj",
+              "RelativeDocumentMoniker": "Kafka_And_Email\\Kafka_And_Email.csproj",
+              "ToolTip": "E:\\FPTU\\Semeter9\\Send_Mail\\Email_Kafka\\Kafka_And_Email\\Kafka_And_Email\\Kafka_And_Email.csproj",
+              "RelativeToolTip": "Kafka_And_Email\\Kafka_And_Email.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-09-05T12:55:51.866Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "IKafkaProducer.cs",
+              "DocumentMoniker": "E:\\FPTU\\Semeter9\\Send_Mail\\Email_Kafka\\Kafka_And_Email\\Application\\Interface\\IKafkaProducer.cs",
+              "RelativeDocumentMoniker": "Application\\Interface\\IKafkaProducer.cs",
+              "ToolTip": "E:\\FPTU\\Semeter9\\Send_Mail\\Email_Kafka\\Kafka_And_Email\\Application\\Interface\\IKafkaProducer.cs",
+              "RelativeToolTip": "Application\\Interface\\IKafkaProducer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-02T03:37:55.397Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "E:\\FPTU\\Semeter9\\Send_Mail\\Email_Kafka\\Kafka_And_Email\\Kafka_And_Email\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "Kafka_And_Email\\Properties\\launchSettings.json",
+              "ToolTip": "E:\\FPTU\\Semeter9\\Send_Mail\\Email_Kafka\\Kafka_And_Email\\Kafka_And_Email\\Properties\\launchSettings.json",
+              "RelativeToolTip": "Kafka_And_Email\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAowBAAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-05T11:15:03.649Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "UserLogin.cs",
+              "DocumentMoniker": "E:\\FPTU\\Semeter9\\Send_Mail\\Email_Kafka\\Kafka_And_Email\\Domain\\Entity\\UserLogin.cs",
+              "RelativeDocumentMoniker": "Domain\\Entity\\UserLogin.cs",
+              "ToolTip": "E:\\FPTU\\Semeter9\\Send_Mail\\Email_Kafka\\Kafka_And_Email\\Domain\\Entity\\UserLogin.cs",
+              "RelativeToolTip": "Domain\\Entity\\UserLogin.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-02T03:06:26.106Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Infrastructure.csproj",
+              "DocumentMoniker": "E:\\FPTU\\Semeter9\\Send_Mail\\Email_Kafka\\Kafka_And_Email\\Service\\Infrastructure.csproj",
+              "RelativeDocumentMoniker": "Service\\Infrastructure.csproj",
+              "ToolTip": "E:\\FPTU\\Semeter9\\Send_Mail\\Email_Kafka\\Kafka_And_Email\\Service\\Infrastructure.csproj",
+              "RelativeToolTip": "Service\\Infrastructure.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-09-02T03:09:11.912Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Domain.csproj",
+              "DocumentMoniker": "E:\\FPTU\\Semeter9\\Send_Mail\\Email_Kafka\\Kafka_And_Email\\Domain\\Domain.csproj",
+              "RelativeDocumentMoniker": "Domain\\Domain.csproj",
+              "ToolTip": "E:\\FPTU\\Semeter9\\Send_Mail\\Email_Kafka\\Kafka_And_Email\\Domain\\Domain.csproj",
+              "RelativeToolTip": "Domain\\Domain.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-09-02T03:11:04.935Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
